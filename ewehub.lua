@@ -68,7 +68,7 @@ local DaftarGearsReal = {
     "XpCookie", "SupremeFoodTray", "TeleportWand", "StarLock", "SupremeAutoFeeder", 
     "PetToy", "TradingTicket", "EggHatcher", "PetWhistle", 
     "GoldenCookie", "MutationBeacon", "EggIncubator", 
-    "ExtremeAutoFeeder", "StormHorn", "GodlyAutoFeeder"
+    "ExtremeAutoFeeder", "StormHorn", "GodlyAutoFeeder", "SizeDice", "LuckyWorm", "BabyBottle"
 } 
 local DaftarGearsDisplay = {
     "Auto Feeder Basic", "Food Scoop", "Basic Food Tray", "Move Tool", 
@@ -76,7 +76,7 @@ local DaftarGearsDisplay = {
     "Xp Cookie", "Supreme Food Tray", "Teleport Wand", "Star Lock", "Supreme Auto Feeder", 
     "Pet Toy", "Trading Ticket", "Egg Hatcher", "Pet Whistle", 
     "Golden Cookie", "Mutation Beacon", "Egg Incubator", 
-    "Extreme Auto Feeder", "Storm Horn", "Godly Auto Feeder"
+    "Extreme Auto Feeder", "Storm Horn", "Godly Auto Feeder", "Size Dice", "Lucky Worm", "Baby Bottle"
 }
 
 local DaftarBaitsReal = {
